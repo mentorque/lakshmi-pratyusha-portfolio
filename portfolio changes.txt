@@ -1,0 +1,40 @@
+Portfolio content — Lakshmi Pratyusha
+
+SITE CONFIG (`src/config/site.ts`)
+- CONTACT_EMAIL: lakshmipratyusha31@gmail.com
+- PHONE: +353 089 229 7875
+- LOCATION: Ireland
+- LINKEDIN: https://www.linkedin.com/in/pratyusha-konda
+- PORTRAIT: `/Lakshmi-Pratyusha_Profile.png`
+
+ASSETS
+- Profile photo: `public/Lakshmi-Pratyusha_Profile.png`
+- OG preview: `public/Lakshmi-Pratyusha_Preview.png` (placeholder — replace with 1200×630 preview image)
+- Favicon: `public/favicon.svg` (LP monogram)
+
+HERO
+- Name: Lakshmi Pratyusha
+- Title: Quality Engineer | QA Testing · ETL · Data Validation
+- Status: Open to work
+- Highlights: 5.5+ years · QA & ETL Testing · Ireland
+
+EXPERIENCE
+- Thermo Fisher Scientific — Associate Sample Coordinator (Nov 2025 – Present)
+- Epsilon — Quality Engineer 2 (Jan 2022 – Nov 2023)
+- Atos Syntel — Associate Consultant (Jun 2018 – Dec 2021)
+
+EDUCATION
+- B.E. Computer Science, Sathyabama Institute of Science and Technology (Jul 2014 – May 2018)
+
+ACHIEVEMENTS (replaces Certificates section)
+- Team Value Award
+- Client Recognition
+- Spot Recognition at Epsilon
+
+DEPLOYMENT
+- Netlify: `npm run build`, publish `dist`
+- Repo name: `lakshmi-pratyusha_portfolio`
+- Site name: `lakshmi-pratyusha` → https://lakshmi-pratyusha.netlify.app
+
+PENDING
+- Replace OG preview image with proper 1200×630 banner (currently uses profile photo)
